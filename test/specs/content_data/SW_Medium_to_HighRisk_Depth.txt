@@ -1,4 +1,3 @@
-This information tells you the flood risk of the land around a building, not the building itself.
 Flooding is hard to predict and there is always a chance any flood water could be deeper than what we show.
 What the flood risk ratings mean
 Chance of flooding to 20cm
@@ -21,7 +20,7 @@ Chance of flooding to 30cm
 Present day
 60cm (2ft)
 30cm (1ft)
-Medium
+Low
 which is the highest likelihood
 20cm (8in)
 2040 – 2060
@@ -30,8 +29,8 @@ which is the highest likelihood
 Medium
 which is the highest likelihood
 20cm (8in)
-At this location there's a Medium chance of flooding to 30cm (or 1ft)
-Between 2040 and 2060 this stays at a Medium chance of flooding to 30cm (or 1ft)
+At this location there's a Low chance of flooding to 30cm (or 1ft)
+Between 2040 and 2060 this increases to a Medium chance of flooding to 30cm (or 1ft)
 At 30cm, flood water can get into homes and buildings. Water at this level can also move a car, damage roads and cause major traffic disruption.
 Chance of flooding to 60cm
 Present day
