@@ -127,6 +127,12 @@ exports.config = {
   //
   // Default request retries count
   connectionRetryCount: 3,
+
+  //
+  // disable new strictSelector options
+  strictSelectors: false,
+  //
+
   //
   // Test runner services
   // Services take over a specific job you don't want to take care of. They enhance
